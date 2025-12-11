@@ -1,0 +1,14 @@
+logs/
+node_modules/
+.vscode/
+build/
+.idea/
+dist/
+coverage/
+src/workers/.DS_Store
+src/.DS_Store
+newrelic_agent.log
+.DS_Store
+.env
+package-lock.json
+out
